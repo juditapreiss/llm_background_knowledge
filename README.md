@@ -1,0 +1,3 @@
+# Generated CHKPs
+
+This repository contains the candidate hidden knowledge pairs (CHKPs) generated as described in the paper "A Hybrid Approach to Literature-Based Discovery: Combining Traditional Methods with LLMs". These were either generated from SemRep triples (`chkps.semrep.beforeMar2023.csv`) or Factuality triples (`chkps.factuality.beforeMar2023.csv`). Both files contain the CHKPs remaining after a pass through llama3.1-8B zero shot background knowledge detection.
